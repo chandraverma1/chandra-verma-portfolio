@@ -1031,3 +1031,84 @@ body {
   letter-spacing: 0.5px;
 }
 
+
+/* ==========================================
+   REFINED EDITORIAL REPORTING ARCHIVE
+   ========================================== */
+
+#article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 55px 38px;
+}
+
+.article-card {
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  align-self: start;
+  overflow: hidden;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #DED0CB;
+  box-shadow: none;
+  transition: transform 0.3s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-3px);
+  box-shadow: none;
+}
+
+.article-card-link {
+  display: block;
+  padding-bottom: 28px;
+  text-decoration: none;
+}
+
+.article-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.article-featured .article-image {
+  aspect-ratio: 16 / 9;
+}
+
+.article-meta {
+  margin-bottom: 13px;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+.article-card h3 {
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.1vw, 30px);
+  line-height: 1.2;
+  font-weight: 400;
+  margin: 0 0 13px;
+}
+
+.article-description {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.article-source {
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  #article-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
