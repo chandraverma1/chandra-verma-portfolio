@@ -1112,3 +1112,40 @@ body {
   }
 }
 
+
+/* Homepage featured photograph */
+
+.hero-feature {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-feature-image {
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  overflow: hidden;
+  background: #DED0CB;
+}
+
+.hero-feature-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.hero-feature:hover .hero-feature-image img {
+  transform: scale(1.025);
+}
+
+@media (max-width: 700px) {
+  .hero-feature-image,
+  .hero-feature-image img {
+    min-height: 350px;
+  }
+}
+
