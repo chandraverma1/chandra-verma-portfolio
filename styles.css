@@ -772,3 +772,154 @@ a:hover {
 .photo-item figcaption span:last-child {
   text-align: right;
 }
+
+
+/* ==========================================
+   CHANDRA VERMA — OXBLOOD EDITORIAL THEME
+   Mixed dark and light layout
+   ========================================== */
+
+:root {
+  --paper: #F4EEE9;
+  --ink: #302329;
+  --muted: #796B6C;
+  --line: #DED0CB;
+  --accent: #784653;
+
+  --burgundy: #29171D;
+  --burgundy-light: #492630;
+  --rose: #B58289;
+  --ivory: #F4EEE9;
+}
+
+/* Main page */
+html {
+  background: var(--paper);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Navigation */
+header,
+.site-header {
+  background: var(--burgundy);
+  color: var(--ivory);
+  border-bottom: 1px solid #50323B;
+}
+
+header a,
+.site-header a,
+nav a {
+  color: var(--ivory);
+  transition: color 0.25s ease;
+}
+
+header a:hover,
+.site-header a:hover,
+nav a:hover {
+  color: var(--rose);
+}
+
+/* Main typography */
+h1, h2, h3, h4, h5 {
+  color: var(--ink);
+}
+
+p {
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--burgundy-light);
+}
+
+/* Reading areas */
+main,
+section,
+article {
+  color: var(--ink);
+}
+
+/* Article and content cards */
+.article-card,
+.clip-card,
+.photo-item {
+  border-color: var(--line);
+}
+
+/* Photography captions */
+.photo-item figcaption {
+  color: var(--muted);
+}
+
+.photo-item figcaption span:first-child {
+  color: var(--accent);
+}
+
+/* Buttons */
+button,
+.button,
+.btn {
+  background: var(--burgundy);
+  color: var(--ivory);
+  border: 1px solid var(--burgundy);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button:hover,
+.button:hover,
+.btn:hover {
+  background: var(--burgundy-light);
+  color: white;
+}
+
+/* Form fields */
+input,
+textarea,
+select {
+  background: #FAF7F3;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 1px solid var(--rose);
+  border-color: var(--rose);
+}
+
+/* Footer */
+footer {
+  background: var(--burgundy);
+  color: var(--ivory);
+  border-top: 1px solid #50323B;
+}
+
+footer p,
+footer a {
+  color: #D3C0BC;
+}
+
+footer a:hover {
+  color: var(--rose);
+}
+
+/* Subtle section dividers */
+hr {
+  border-color: var(--line);
+}
+
+/* Selection colour */
+::selection {
+  background: var(--rose);
+  color: var(--burgundy);
+}
+
