@@ -739,3 +739,36 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Photography gallery refinements */
+
+.photo-gallery {
+  align-items: start;
+  gap: 75px 35px;
+}
+
+.photo-item {
+  overflow: hidden;
+}
+
+.photo-item img {
+  cursor: zoom-in;
+  transition: transform 0.8s cubic-bezier(.2,.7,.2,1),
+              filter 0.5s ease;
+}
+
+.photo-item:hover img {
+  transform: scale(1.025);
+  filter: brightness(.94);
+}
+
+.photo-item figcaption {
+  padding-top: 17px;
+  font-family: var(--sans);
+  letter-spacing: .2px;
+}
+
+.photo-item figcaption span:last-child {
+  text-align: right;
+}
