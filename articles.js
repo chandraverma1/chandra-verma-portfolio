@@ -22,7 +22,7 @@ const articles = [
     type: "reporting",
     category: "Politics",
     description: "Is the Republican’s message on public safety enough to sway left-leaning voters?",
-    url: "https://chandraverma.substack.com/",
+    url: "https://cjspolitics.substack.com/p/saritha-komatireddys-law-and-order",
     featured: false
   },
   {
