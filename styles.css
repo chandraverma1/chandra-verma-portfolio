@@ -408,18 +408,26 @@ a:hover {
 }
 
 .hero-feature-caption {
+  display: block;
+  width: 100%;
   padding-top: 17px;
+  position: relative;
+  color: var(--ink);
 }
 
 .hero-feature-caption span {
+  display: block;
   color: var(--muted);
   font-size: 10px;
+  line-height: 1.6;
   letter-spacing: 1.2px;
   text-transform: uppercase;
 }
 
 .hero-feature-caption h2 {
+  display: block;
   margin: 8px 0;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 25px;
   font-weight: 500;
