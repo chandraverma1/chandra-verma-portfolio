@@ -10,7 +10,7 @@ const articles = [
   category: "Local Politics",
   description: "A story about the people and decisions behind the renaming of a New York City playground.",
   url: "https://columbianewsservice.com/2026/12/22/who-gets-to-choose-a-playgrounds-new-name/",
-  image: "images/articles/playground.jpg",
+  image: "images/articles/playground.jpeg",
   featured: true
 },
   {
