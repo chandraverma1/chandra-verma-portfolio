@@ -580,37 +580,33 @@ a:hover {
   gap: 65px 35px;
 }
 
+
 .photo-item {
   margin: 0;
+  min-width: 0;
+  background: transparent;
 }
 
 .photo-item img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  background: #e5e1d8;
-  transition: transform 0.6s ease;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: transparent;
+  transition: opacity 0.4s ease;
 }
 
 .photo-item:hover img {
-  transform: scale(1.015);
+  opacity: 0.92;
 }
 
 .photo-large {
   grid-column: 1 / -1;
 }
 
-.photo-large img {
-  aspect-ratio: 16 / 9;
-}
-
 .photo-wide {
   grid-column: 1 / -1;
-}
-
-.photo-wide img {
-  aspect-ratio: 16 / 8;
 }
 
 .photo-item figcaption {
@@ -641,13 +637,7 @@ a:hover {
   .photo-wide {
     grid-column: auto;
   }
-
-  .photo-large img,
-  .photo-wide img {
-    aspect-ratio: 4 / 5;
-  }
 }
-
 
 .subscribe-page {
   min-height: 75vh;
