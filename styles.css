@@ -2,11 +2,17 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 :root {
-  --paper: #f8f7f3;
-  --ink: #20201e;
-  --muted: #77756f;
-  --line: #dedbd3;
-  --accent: #9b4938;
+  --paper: #F4EEE9;
+  --ink: #302329;
+  --muted: #796B6C;
+  --line: #DED0CB;
+  --accent: #784653;
+
+  --burgundy: #29171D;
+  --burgundy-light: #492630;
+  --rose: #B58289;
+  --ivory: #F4EEE9;
+
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'DM Sans', Arial, sans-serif;
 }
@@ -49,8 +55,8 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  background: rgba(248, 247, 243, 0.96);
-  border-bottom: 1px solid var(--line);
+  background: rgba(41, 23, 29, 0.97);
+  border-bottom: 1px solid #50323B;
   backdrop-filter: blur(12px);
 }
 
@@ -923,3 +929,38 @@ hr {
   color: var(--burgundy);
 }
 
+/* Oxblood navigation and footer */
+.site-header .wordmark,
+.site-header .main-nav a {
+  color: #F4EEE9;
+}
+
+.site-header .main-nav a:hover {
+  color: #B58289;
+}
+
+.site-footer {
+  background: #29171D;
+  color: #D3C0BC;
+  border-top: 1px solid #50323B;
+}
+
+.site-footer p {
+  color: #D3C0BC;
+}
+
+/* Warm ivory reading surfaces */
+body {
+  background: #F4EEE9;
+  color: #302329;
+}
+
+.eyebrow,
+.article-card .article-meta {
+  color: #784653;
+}
+
+.text-link {
+  color: #784653;
+  border-color: #784653;
+}
