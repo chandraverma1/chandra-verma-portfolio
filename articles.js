@@ -1,16 +1,18 @@
 
 const articles = [
-  {
-    title: "Who Gets to Choose a Playground's New Name?",
-    date: "2026-12-22",
-    displayDate: "December 22, 2026",
-    source: "Columbia News Service",
-    type: "reporting",
-    category: "Local Politics",
-    description: "A story about the people and decisions behind the renaming of a New York City playground.",
-    url: "https://columbianewsservice.com/2026/12/22/who-gets-to-choose-a-playgrounds-new-name/",
-    featured: true
-  },
+  
+{
+  title: "Who Gets to Choose a Playground's New Name?",
+  date: "2026-12-22",
+  displayDate: "December 22, 2026",
+  source: "Columbia News Service",
+  type: "reporting",
+  category: "Local Politics",
+  description: "A story about the people and decisions behind the renaming of a New York City playground.",
+  url: "https://columbianewsservice.com/2026/12/22/who-gets-to-choose-a-playgrounds-new-name/",
+  image: "images/articles/playground.jpg",
+  featured: true
+},
   {
     title: "Saritha Komatireddy’s ‘Law and Order’ Pitch Struggles to Break Through to Democrats",
     date: "2026-11-03",
