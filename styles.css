@@ -755,38 +755,79 @@ a:hover {
 }
 
 
-/* Photography gallery refinements */
+
+/* Photography gallery */
 
 .photo-gallery {
+  width: 84%;
+  max-width: 1400px;
+  margin: 70px auto 120px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 65px 35px;
   align-items: start;
-  gap: 75px 35px;
 }
 
 .photo-item {
-  overflow: hidden;
+  min-width: 0;
+  margin: 0;
 }
 
 .photo-item img {
-  cursor: zoom-in;
-  transition: transform 0.8s cubic-bezier(.2,.7,.2,1),
-              filter 0.5s ease;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #e9e3df;
+  transition: opacity 0.35s ease;
 }
 
 .photo-item:hover img {
-  transform: scale(1.025);
-  filter: brightness(.94);
+  opacity: 0.92;
+}
+
+.photo-large {
+  grid-column: span 2;
+}
+
+.photo-large img {
+  max-height: 780px;
+  object-position: center;
+}
+
+.photo-wide {
+  grid-column: span 2;
+}
+
+.photo-wide img {
+  max-height: 650px;
+  object-position: center;
 }
 
 .photo-item figcaption {
-  padding-top: 17px;
-  font-family: var(--sans);
-  letter-spacing: .2px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 13px;
+  color: #796B6C;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-.photo-item figcaption span:last-child {
-  text-align: right;
-}
+@media (max-width: 700px) {
+  .photo-gallery {
+    width: 88%;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 45px;
+  }
 
+  .photo-large,
+  .photo-wide {
+    grid-column: span 1;
+  }
+}
 
 /* ==========================================
    CHANDRA VERMA — OXBLOOD EDITORIAL THEME
