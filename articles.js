@@ -23,6 +23,8 @@ const articles = [
     category: "Politics",
     description: "Is the Republican’s message on public safety enough to sway left-leaning voters?",
     url: "https://cjspolitics.substack.com/p/saritha-komatireddys-law-and-order",
+    image: "images/articles/saritha.jpeg",
+    imageAlt: "Saritha Komatireddy's Press Conference",
     featured: false
   },
   {
