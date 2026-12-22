@@ -26,7 +26,7 @@ const articles = [
     featured: false
   },
   {
-    title: "Communication Climate Change Requires a Language People Know",
+    title: "Communicating Climate Change Requires a Language People Know",
     date: "2026-10-16",
     displayDate: "October 16, 2026",
     source: "Columbia News Service",
