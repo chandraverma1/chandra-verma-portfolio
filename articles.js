@@ -16,21 +16,21 @@ const articles = [
     date: "2026-11-03",
     displayDate: "November 3, 2026",
     source: "Unarchived",
-    type: "opinion",
+    type: "reporting",
     category: "Politics",
     description: "Is the Republican’s message on public safety enough to sway left-leaning voters?",
     url: "https://chandraverma.substack.com/",
     featured: false
   },
   {
-    title: "Climate Week 2026",
+    title: "Communication Climate Change Requires a Language People Know",
     date: "2026-10-16",
     displayDate: "October 16, 2026",
     source: "Columbia News Service",
     type: "reporting",
     category: "Climate",
     description: "CNS reporters covered Climate Week NYC, which featured 1,500 events across the city and drew more than 120,000 participants.",
-    url: "#",
+    url: "https://columbianewsservice.com/2026/10/19/communicating-climate-change-requires-a-language-people-know/",
     featured: true
   },
   {
@@ -52,7 +52,7 @@ const articles = [
     type: "opinion",
     category: "Culture",
     description: "It's funny how things from my childhood only become beautiful when they are claimed by someone outside my culture.",
-    url: "#",
+    url: "https://soasspirit.co.uk/colonialism-but-make-it-fashion/",
     featured: false
   },
   {
@@ -63,7 +63,7 @@ const articles = [
     type: "reporting",
     category: "Investigations",
     description: "When prohibition fuels addiction, the policy itself demands scrutiny.",
-    url: "#",
+    url: "https://indianexpress.com/article/cities/patna/bihar-prohibition-four-fold-jump-in-drug-cases-since-2016-alcohol-ban-10187877/",
     featured: true
   },
   {
@@ -74,7 +74,7 @@ const articles = [
     type: "opinion",
     category: "Gender",
     description: "Redefining consent in marriage is not just a legal need, but a moral necessity.",
-    url: "#",
+    url: "https://soasspirit.co.uk/marital-rape-in-india-the-need-for-legal-reform/",
     featured: false
   },
   {
@@ -85,7 +85,7 @@ const articles = [
     type: "opinion",
     category: "Culture",
     description: "Insecurities are no longer just being exploited – they're being actively created.",
-    url: "#",
+    url: "https://soasspirit.co.uk/commodification-of-self-care-from-political-resistance-to-consumer-culture/",
     featured: false
   }
 ];
