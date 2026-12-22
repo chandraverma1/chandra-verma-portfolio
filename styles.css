@@ -1249,3 +1249,46 @@ body {
     min-height: 350px;
   }
 }
+
+
+/* FORCE HOMEPAGE FEATURE TO LANDSCAPE */
+
+.hero {
+  align-items: center !important;
+  grid-auto-rows: auto !important;
+}
+
+.hero-feature {
+  align-self: center !important;
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 16 / 9 !important;
+  overflow: hidden !important;
+}
+
+.hero-feature-image {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 16 / 9 !important;
+  overflow: hidden !important;
+}
+
+.hero-feature-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+}
+
+@media (max-width: 700px) {
+  .hero-feature {
+    aspect-ratio: 16 / 9 !important;
+  }
+}
