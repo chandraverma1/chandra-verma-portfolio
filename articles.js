@@ -35,6 +35,8 @@ const articles = [
     type: "reporting",
     category: "Climate",
     description: "CNS reporters covered Climate Week NYC, which featured 1,500 events across the city and drew more than 120,000 participants.",
+    image: "images/articles/climate.jpeg",
+    imageAlt: "Climate Week Conference",
     url: "https://columbianewsservice.com/2026/10/19/communicating-climate-change-requires-a-language-people-know/",
     featured: true
   },
