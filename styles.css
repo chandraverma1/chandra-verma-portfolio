@@ -329,3 +329,32 @@ a:hover {
     gap: 0;
   }
 }
+
+
+/* Navigation movement */
+.site-header {
+  transition: transform 0.35s ease;
+}
+
+.site-header.header-hidden {
+  transform: translateY(-100%);
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.empty-message {
+  grid-column: 1 / -1;
+  padding: 35px 0;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
