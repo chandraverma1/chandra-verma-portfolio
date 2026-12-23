@@ -48,7 +48,9 @@ const articles = [
     type: "opinion",
     category: "Politics",
     description: "As if shame can be outsourced.",
-    url: "https://chandraverma.substack.com/",
+    image: "images/articles/india.jpg",
+    imageAlt: "Nivedita Singh",
+    url: "https://chandraverma.substack.com/p/india-to-the-world-is-what-bihar",
     featured: false
   },
   {
